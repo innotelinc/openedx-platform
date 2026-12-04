@@ -23,7 +23,7 @@ class Command(BaseCommand):
 
     def add_arguments(self, parser):
         parser.add_argument('email_address',
-                            help='Email address of user whose retirement request will be cancelled.')
+                            help='Email address of user whose retirement request will be canceled.')
 
     def handle(self, *args, **options):
         """
@@ -51,4 +51,4 @@ class Command(BaseCommand):
 
         handle_retirement_cancellation(retirement_status, email_address)
 
-        print(f"Successfully cancelled retirement request for user with email address '{email_address}'.")
+        print(f"Successfully canceled retirement request for user with email address '{email_address}'.")

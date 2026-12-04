@@ -153,12 +153,6 @@
     "lms/static/js/spec/edxnotes/plugins/caret_navigation_spec.js": {
       "cancelled": 2
     },
-    "openedx/core/djangoapps/user_api/management/commands/cancel_user_retirement_request.py": {
-      "cancelled": 2
-    },
-    "openedx/core/djangoapps/user_api/management/tests/test_cancel_retirement.py": {
-      "cancelled": 1
-    },
     "openedx/core/lib/tests/test_request_utils.py": {
       "maths": 14
     },

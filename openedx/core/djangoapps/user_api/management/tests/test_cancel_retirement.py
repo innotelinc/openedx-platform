@@ -34,7 +34,7 @@ def test_successful_cancellation(setup_retirement_states, logged_out_retirement_
     user = User.objects.get(email=logged_out_retirement_request.original_email)
     # Ensure the user has a usable password so they can go through the reset flow
     assert not user.password.startswith(UNUSABLE_PASSWORD_PREFIX)
-    assert "Successfully cancelled retirement request for user with email address" in output
+    assert "Successfully canceled retirement request for user with email address" in output
     assert logged_out_retirement_request.original_email in output
 
 
