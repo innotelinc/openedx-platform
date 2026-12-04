@@ -45,7 +45,7 @@ def test_cancellation_in_unrecoverable_state(setup_retirement_states, logged_out
     retiring_lms_state = RetirementState.objects.get(state_name='RETIRING_LMS')
     logged_out_retirement_request.current_state = retiring_lms_state
     logged_out_retirement_request.save()
-    with pytest.raises(CommandError, match=r'Retirement requests can only be cancelled for users in the PENDING state'):
+    with pytest.raises(CommandError, match=r'Retirement requests can only be canceled for users in the PENDING state'):
         call_command('cancel_user_retirement_request', logged_out_retirement_request.original_email)
 
 

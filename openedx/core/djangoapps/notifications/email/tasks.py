@@ -739,7 +739,7 @@ def send_buffered_digest(
     try:
         # Re-check feature flags
         if DISABLE_EMAIL_NOTIFICATIONS.is_enabled():
-            logger.info('Email notifications disabled, cancelling digest')
+            logger.info('Email notifications disabled, canceling digest')
             return
 
         user = User.objects.get(id=user_id)

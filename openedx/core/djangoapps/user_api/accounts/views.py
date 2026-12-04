@@ -835,7 +835,7 @@ class CancelAccountRetirementStatusView(ViewSet):
             return Response(
                 status=status.HTTP_400_BAD_REQUEST,
                 data={
-                    "message": f"Retirement requests can only be cancelled for users in the PENDING state. Current "
+                    "message": f"Retirement requests can only be canceled for users in the PENDING state. Current "
                     f"request state for '{retirement.original_username}': "
                     f"{retirement.current_state.state_name}"
                 },

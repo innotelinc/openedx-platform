@@ -417,7 +417,7 @@
         var stackPtr = 0; // The index of the current state
         var mode = 'none';
         var lastState; // The last state
-        var timer; // The setTimeout handle for cancelling the timer
+        var timer; // The setTimeout handle for canceling the timer
         var inputStateObj;
 
         // Set the mode for later logic steps.

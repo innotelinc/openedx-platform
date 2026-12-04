@@ -67,7 +67,7 @@ class MigrationStep(Enum):
     UserTaskStatus.{PENDING,FAILED,CANCELED,SUCCEEDED}.
     """
     VALIDATING_INPUT = 'Validating migration parameters'
-    CANCELLING_OLD = 'Cancelling any redundant migration tasks'
+    CANCELLING_OLD = 'Canceling any redundant migration tasks'
     LOADING = 'Loading legacy content from ModulesStore'
     STAGING = 'Staging legacy content for import'
     PARSING = 'Parsing staged OLX'

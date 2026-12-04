@@ -55,7 +55,7 @@ function($, _, Backbone, Feedback, AlertView, XBlockViewUtils, MoveXBlockUtils, 
                 data.sourceXBlockElement.show();
                 showMovedNotification(
                     StringUtils.interpolate(
-                        gettext('Move cancelled. "{sourceDisplayName}" has been moved back to its original location.'),
+                        gettext('Move canceled. "{sourceDisplayName}" has been moved back to its original location.'),
                         {
                             sourceDisplayName: data.sourceDisplayName
                         }

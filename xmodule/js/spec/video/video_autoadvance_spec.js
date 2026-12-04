@@ -19,7 +19,7 @@
             window.onTouchBasedDevice = oldOTBD;
             jasmine.clock().uninstall();
         });
-        describe('when auto-advance feature is unset (default behaviour)', function() {
+        describe('when auto-advance feature is unset (default behavior)', function() {
             beforeEach(function() {
                 state = jasmine.initializePlayer('video.html');
                 appendLoadFixtures('sequence.html');

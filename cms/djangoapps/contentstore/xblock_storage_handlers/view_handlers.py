@@ -329,7 +329,7 @@ def handle_xblock(request, usage_key_string=None):
             )
 
         return JsonResponse(
-            {"error": "Patch request did not recognise any parameters to handle."},
+            {"error": "Patch request did not recognize any parameters to handle."},
             status=400,
         )
     else:

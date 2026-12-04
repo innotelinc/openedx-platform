@@ -3086,7 +3086,7 @@ DISCUSSION_MODERATION_EDIT_REASON_CODES = {
 # from the internal reason code representation, to  an internationalizable label
 #  to be shown to moderators in the form UI.
 DISCUSSION_MODERATION_CLOSE_REASON_CODES = {
-    "academic-integrity": _("Post violates honour code or academic integrity"),
+    "academic-integrity": _("Post violates honor code or academic integrity"),
     "read-only": _("Post should be read-only"),
     "duplicate": _("Post is a duplicate"),
     "off-topic": _("Post is off-topic"),

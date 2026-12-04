@@ -42,7 +42,7 @@ class Command(BaseCommand):
         # Check if the user has started the retirement process -or- not.
         if retirement_status.current_state.state_name != 'PENDING':
             raise CommandError(
-                "Retirement requests can only be cancelled for users in the PENDING state."  # noqa: UP032
+                "Retirement requests can only be canceled for users in the PENDING state."  # noqa: UP032
                 " Current request state for '{}': {}".format(
                     email_address,
                     retirement_status.current_state.state_name

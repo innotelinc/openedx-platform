@@ -2052,7 +2052,7 @@ class TestMoveItem(ItemTest):
         response = json.loads(response.content.decode("utf-8"))
         self.assertEqual(  # noqa: PT009
             response["error"],
-            "Patch request did not recognise any parameters to handle.",
+            "Patch request did not recognize any parameters to handle.",
         )
 
     def _verify_validation_message(

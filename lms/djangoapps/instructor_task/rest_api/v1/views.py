@@ -77,7 +77,7 @@ class ModifyScheduledBulkEmailInstructorTask(generics.DestroyAPIView, generics.U
         course_id = kwargs["course_id"]
         schedule_id = kwargs["schedule_id"]
 
-        log.info(f"Cancelling instructor task schedule with id '{schedule_id}' in course '{course_id}'")
+        log.info(f"Canceling instructor task schedule with id '{schedule_id}' in course '{course_id}'")
         try:
             schedule = InstructorTaskSchedule.objects.get(id=schedule_id)
         except InstructorTaskSchedule.DoesNotExist:

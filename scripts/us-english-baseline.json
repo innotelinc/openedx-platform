@@ -5,26 +5,8 @@
       "analyse": 19,
       "analysed": 2
     },
-    "cms/djangoapps/contentstore/video_storage_handlers.py": {
-      "cancelled": 1
-    },
-    "cms/djangoapps/contentstore/views/tests/test_block.py": {
-      "recognise": 1
-    },
-    "cms/djangoapps/contentstore/xblock_storage_handlers/view_handlers.py": {
-      "recognise": 1
-    },
-    "cms/djangoapps/modulestore_migrator/tasks.py": {
-      "cancelling": 1
-    },
-    "cms/static/js/spec/views/move_xblock_spec.js": {
-      "cancelled": 1
-    },
     "cms/static/js/spec/views/pages/course_outline_spec.js": {
       "cancelled": 2
-    },
-    "cms/static/js/views/utils/move_xblock_utils.js": {
-      "cancelled": 1
     },
     "common/static/js/vendor/CodeMirror/codemirror.js": {
       "signalling": 1
@@ -159,18 +141,6 @@
       "traveller": 1,
       "wilful": 1
     },
-    "lms/djangoapps/instructor/docs/references/instructor-v2-course-info-spec.yaml": {
-      "cancelled": 1
-    },
-    "lms/djangoapps/instructor_task/rest_api/v1/views.py": {
-      "cancelling": 1
-    },
-    "lms/envs/common.py": {
-      "honour": 1
-    },
-    "lms/static/js/Markdown.Editor.js": {
-      "cancelling": 1
-    },
     "lms/static/js/learner_dashboard/spec/program_details_sidebar_view_spec.js": {
       "behaviour": 4,
       "honours": 2,
@@ -183,35 +153,14 @@
     "lms/static/js/spec/edxnotes/plugins/caret_navigation_spec.js": {
       "cancelled": 2
     },
-    "lms/templates/instructor/instructor_dashboard_2/send_email.html": {
-      "cancelled": 1
-    },
-    "lms/templates/widgets/cookie-consent.html": {
-      "initialise": 1
-    },
-    "openedx/core/djangoapps/notifications/email/tasks.py": {
-      "cancelling": 1
-    },
-    "openedx/core/djangoapps/user_api/accounts/forms.py": {
-      "cancelled": 1
-    },
-    "openedx/core/djangoapps/user_api/accounts/tests/test_views.py": {
-      "cancelled": 1
-    },
-    "openedx/core/djangoapps/user_api/accounts/views.py": {
-      "cancelled": 1
-    },
     "openedx/core/djangoapps/user_api/management/commands/cancel_user_retirement_request.py": {
-      "cancelled": 3
+      "cancelled": 2
     },
     "openedx/core/djangoapps/user_api/management/tests/test_cancel_retirement.py": {
-      "cancelled": 2
+      "cancelled": 1
     },
     "openedx/core/lib/tests/test_request_utils.py": {
       "maths": 14
-    },
-    "xmodule/js/spec/video/video_autoadvance_spec.js": {
-      "behaviour": 1
     },
     "xmodule/tests/test_content.py": {
       "humour": 2

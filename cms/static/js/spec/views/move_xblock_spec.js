@@ -469,7 +469,7 @@ describe('MoveXBlock', function() {
     verifyUndoConfirmationFeedbackTitleText = function(displayName) {
         expect(getMovedAlertNotification().find('.title').html()).toEqual(
             StringUtils.interpolate(
-                'Move cancelled. "{sourceDisplayName}" has been moved back to its original location.',
+                'Move canceled. "{sourceDisplayName}" has been moved back to its original location.',
                 {
                     sourceDisplayName: displayName
                 }

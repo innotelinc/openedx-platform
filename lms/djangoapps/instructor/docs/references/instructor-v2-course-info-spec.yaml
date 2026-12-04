@@ -73,7 +73,7 @@ paths:
         - `PROGRESS`: Task is currently executing
         - `SUCCESS`: Task finished successfully
         - `FAILURE`: Task encountered an error
-        - `REVOKED`: Task was cancelled
+        - `REVOKED`: Task was canceled
       operationId: listInstructorTasks
       produces:
         - application/json

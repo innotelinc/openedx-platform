@@ -310,7 +310,7 @@ class TestCancelAccountRetirementStatusView(UserAPITestCase):
         response = client.post(url, data={'retirement_id': user_retirement_status.id})
         assert response.status_code == status.HTTP_400_BAD_REQUEST
         assert response.data == {
-            "message": f"Retirement requests can only be cancelled for users in the PENDING state. "
+            "message": f"Retirement requests can only be canceled for users in the PENDING state. "
                        f"Current request state for '{user_retirement_status.original_username}': "
                        f"{user_retirement_status.current_state.state_name}"
         }
