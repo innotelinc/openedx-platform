@@ -18,7 +18,7 @@
              * Fetch the learner data, then redirect the user to a enterprise selection page if multiple
              * enterprises were found.
              * @param  {string} nextUrl The URL to redirect to after multiple enterprise selection or incase
-             * the selection page is bypassed e.g. when dealing with direct enrolment urls.
+             * the selection page is bypassed e.g. when dealing with direct enrollment urls.
              */
             check: function(nextUrl, edxUserInfoCookieName) {
                 var view = this;

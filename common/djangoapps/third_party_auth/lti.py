@@ -58,7 +58,7 @@ class LTIAuthBackend(BaseAuth):
         # Save extra data into session.
         # While Basic LTI 1.0 specifies that the message is to be signed using OAuth, implying
         # that any GET parameters should be stripped from the base URL and included as signed
-        # parameters, typical LTI Tool Consumer implementations do not support this behaviour. As
+        # parameters, typical LTI Tool Consumer implementations do not support this behavior. As
         # a workaround, we accept TPA parameters from LTI custom parameters prefixed with "tpa_".
 
         for field_name in self.setting('FIELDS_STORED_IN_SESSION', []):

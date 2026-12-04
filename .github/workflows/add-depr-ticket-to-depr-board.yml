@@ -1,5 +1,5 @@
 # Run the workflow that adds new tickets that are either:
-# - labelled "DEPR"
+# - labeled "DEPR"
 # - title starts with "[DEPR]"
 # - body starts with "Proposal Date" (this is the first template field)
 # to the org-wide DEPR project board

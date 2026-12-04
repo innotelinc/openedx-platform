@@ -99,7 +99,7 @@ class ReceiversTest(SharedModuleStoreTestCase):
 class GrantStaffToSuperusersTest(TestCase):
     """
     Tests for the ``grant_staff_access_to_superusers`` pre_save receiver, which
-    grants ``is_staff`` to any superuser. The behaviour is grant-only: it never
+    grants ``is_staff`` to any superuser. The behavior is grant-only: it never
     removes ``is_staff`` when a user stops being a superuser.
     """
 

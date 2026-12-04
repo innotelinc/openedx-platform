@@ -20,7 +20,7 @@ from xmodule.modulestore.tests.factories import (  # pylint: disable=wrong-impor
 
 class StubAggregatorXBlock(XBlock):
     """
-    XBlock to test behaviour of BlockCompletionTransformer
+    XBlock to test behavior of BlockCompletionTransformer
     when transforming aggregator XBlock.
     """
     completion_mode = XBlockCompletionMode.AGGREGATOR
@@ -29,7 +29,7 @@ class StubAggregatorXBlock(XBlock):
 
 class StubExcludedXBlock(XBlock):
     """
-    XBlock to test behaviour of BlockCompletionTransformer
+    XBlock to test behavior of BlockCompletionTransformer
     when transforming excluded XBlock.
     """
     completion_mode = XBlockCompletionMode.EXCLUDED
@@ -37,14 +37,14 @@ class StubExcludedXBlock(XBlock):
 
 class StubCompletableXBlock(XBlock, CompletableXBlockMixin):
     """
-    XBlock to test behaviour of BlockCompletionTransformer
+    XBlock to test behavior of BlockCompletionTransformer
     when transforming completable XBlock.
     """
 
 
 class BlockCompletionTransformerTestCase(TransformerRegistryTestMixin, CompletionWaffleTestMixin, ModuleStoreTestCase):
     """
-    Tests behaviour of BlockCompletionTransformer
+    Tests behavior of BlockCompletionTransformer
     """
     TRANSFORMER_CLASS_TO_TEST = BlockCompletionTransformer
     # Has to be 1.0 for 'complete' to function properly. The Completion api only uses 0.0 and 1.0 right now

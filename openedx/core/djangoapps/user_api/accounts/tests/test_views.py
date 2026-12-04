@@ -975,7 +975,7 @@ class TestAccountsAPI(FilteredQueryCountMixin, CacheIsolationTestCase, UserAPITe
     def test_patch_account_empty_string(self):
         """
         Tests the behavior of patch when attempting to set fields with a select list of options to the empty string.
-        Also verifies the behaviour when setting to None.
+        Also verifies the behavior when setting to None.
         """
         self.client.login(username=self.user.username, password=TEST_PASSWORD)
         for field_name in ["gender", "level_of_education", "country", "state"]:

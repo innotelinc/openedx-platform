@@ -1,5 +1,5 @@
 """
-Module to put all pytest hooks that modify pytest behaviour
+Module to put all pytest hooks that modify pytest behavior
 """
 import io  # pylint: disable=unused-import  # noqa: F401
 import json

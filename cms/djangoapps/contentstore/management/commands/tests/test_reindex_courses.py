@@ -148,7 +148,7 @@ class TestReindexCourse(ModuleStoreTestCase):
                 self.assertCountEqual(patched_index.mock_calls, expected_calls)  # noqa: PT009
 
     def test_given_all_key_prompts_and_reindexes_all_courses_cancelled(self):
-        """ Test that does not reindex anything when --all key is given and cancelled """
+        """ Test that does not reindex anything when --all key is given and canceled """
         with mock.patch(self.YESNO_PATCH_LOCATION) as patched_yes_no:
             patched_yes_no.return_value = False
             with mock.patch(self.REINDEX_PATH_LOCATION) as patched_index, \

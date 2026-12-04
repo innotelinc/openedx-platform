@@ -139,7 +139,7 @@ LOG_REQUEST_USER_CHANGE_HEADERS_DURATION = getattr(settings, 'LOG_REQUEST_USER_C
 # .. toggle_description: Invalidate session and response if mismatch detected.
 #   That is, when the `user` attribute of the request object gets changed or
 #   no longer matches the session, the session will be invalidated and the
-#   response cancelled (changed to an error). This is intended as a backup
+#   response canceled (changed to an error). This is intended as a backup
 #   safety measure in case an attacker (or bug) is able to change the user
 #   on a session in an unexpected way.
 # .. toggle_warning: Should be disabled if debugging mismatches using the

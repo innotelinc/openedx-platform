@@ -384,7 +384,7 @@ class BulkMigrationViewSet(StatusViewSet):
         Remove the `POST .../cancel` endpoint, which was inherited from StatusViewSet.
 
         Bulk-migration tasks and migration tasks, under the hood, are the same thing.
-        So, bulk-migration tasks can be cancelled with:
+        So, bulk-migration tasks can be canceled with:
            POST .../migrations/<uuid>/cancel
 
         We disable this endpoint to avoid confusion.

@@ -20,7 +20,7 @@ pytestmark = pytest.mark.django_db
 
 def test_successful_cancellation(setup_retirement_states, logged_out_retirement_request, capsys):  # pylint: disable=redefined-outer-name, unused-argument  # noqa: F811
     """
-    Test a successfully cancelled retirement request.
+    Test a successfully canceled retirement request.
     """
     call_command('cancel_user_retirement_request', logged_out_retirement_request.original_email)
     output = capsys.readouterr().out

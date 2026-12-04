@@ -93,7 +93,7 @@ def ignored_error_exception_handler(exc, context):
     """
     Replacement for DRF's default exception handler to enable observing ignored errors.
 
-    In addition to the default behaviour, add logging and monitoring for ignored errors.
+    In addition to the default behavior, add logging and monitoring for ignored errors.
     """
     # Call REST framework's default exception handler first to get the standard error response.
     response = exception_handler(exc, context)

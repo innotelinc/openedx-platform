@@ -74,7 +74,7 @@ describe('XBlockStringFieldEditorView', function() {
             } else {
                 displayNameInput.change();
             }
-            // No requests should be made when the edit is cancelled client-side
+            // No requests should be made when the edit is canceled client-side
             AjaxHelpers.expectNoRequests(requests);
             EditHelpers.verifyInlineEditChange(fieldEditorView.$el, initialDisplayName);
             expect(fieldEditorView.model.get('display_name')).toBe(initialDisplayName);

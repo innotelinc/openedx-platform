@@ -27,7 +27,7 @@ We can add a new field called ``teams_enabled`` (or simply ``enabled``) to the
 Currently the ``is_enabled`` method on
 ``openedx.core.lib.teams_config.TeamsConfig`` simply checks that the team_sets
 list isn't empty, it should switch to checking for the the ``enabled`` field
-instead. It can fall back to the existing behaviour so existing courses work
+instead. It can fall back to the existing behavior so existing courses work
 as-is. However, any update to the value will add this boolean field.
 
 Alternative

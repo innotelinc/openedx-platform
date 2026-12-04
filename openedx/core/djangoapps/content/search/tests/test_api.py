@@ -1674,7 +1674,7 @@ class TestWaitForMeiliTaskTimeout(TestCase):
 
     def test_waits_indefinitely_by_default(self):
         """
-        Omitting ``timeout`` must keep the historical behaviour, which reindex and the management
+        Omitting ``timeout`` must keep the historical behavior, which reindex and the management
         commands rely on. Verified by letting the task complete on the second poll.
         """
         client = MagicMock()

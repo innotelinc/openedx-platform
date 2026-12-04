@@ -74,7 +74,7 @@ Every REST API URL in the platform must match:
    This also rules out stutter, since ``/api/course/v1/courses/`` reads correctly
    where ``/api/courses/v1/courses/`` does not.
 3. **The API name describes the domain, not the code.** It must not be the
-   implementing Django app's name, an artefact of package layout, or an MFE screen.
+   implementing Django app's name, an artifact of package layout, or an MFE screen.
    Each concept gets one name platform-wide, and a generic name such as ``tasks``
    is not claimed by a single service.
 4. **Resource names are concrete, lowercase** ``snake_case``. Not abstract
@@ -135,7 +135,7 @@ Every REST API URL in the platform must match:
     or both may, but if both do it must resolve to the same contract — as
     ``/api/user/`` and ``/api/learning_sequences/`` already do. ``{api_name}``
     values are reserved platform-wide, including names claimed by plugin apps and
-    by third-party URLconfs the platform mounts. Service-specific behaviour is
+    by third-party URLconfs the platform mounts. Service-specific behavior is
     distinguished in the name (``/api/authoring/v1/`` for Studio,
     ``/api/course/v1/`` for the LMS) rather than by overloading one name, and each
     endpoint has exactly one canonical address, which collapses dual mounts such
@@ -250,7 +250,7 @@ Code examples
 
    urlpatterns = [
        path("", include(router.urls)),
-       # one level of nesting; the parent is a plural collection with a labelled key
+       # one level of nesting; the parent is a plural collection with a labeled key
        path(
            "courses/<course_key:course_key>/team_members/<str:username>/",
            CourseTeamMemberViewSet.as_view({"get": "retrieve", "delete": "destroy"}),

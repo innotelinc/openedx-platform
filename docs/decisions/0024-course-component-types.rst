@@ -92,11 +92,11 @@ Waffle Flag `...enable_course_component_types_page`
    :header-rows: 1
 
    * - Flag state
-     - Behaviour
+     - Behavior
    * - **Enabled**
      - "Course Component Types" appears under *Content* menu; Course Component Types page is accessible.
    * - **Disabled**
-     - Legacy behaviour intact, Course Component Types page is hidden.
+     - Legacy behavior intact, Course Component Types page is hidden.
 
 Advanced Modules Field Deprecation
 ==================================

@@ -269,7 +269,7 @@ def get_next_url_for_login_page(request, include_host=False):
     the specified course.
 
     Otherwise, we go to the ?next= query param or the configured custom
-    redirection url (the default behaviour is to go to /dashboard).
+    redirection url (the default behavior is to go to /dashboard).
 
     If THIRD_PARTY_AUTH_HINT is set, then `tpa_hint=<hint>` is added as a query parameter.
 

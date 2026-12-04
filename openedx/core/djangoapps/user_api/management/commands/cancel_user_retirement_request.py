@@ -1,6 +1,6 @@
 """
 Use this mgmt command when a user requests retirement mistakenly, then requests
-for the retirement request to be cancelled. The command can't cancel a retirement
+for the retirement request to be canceled. The command can't cancel a retirement
 that has already commenced - only pending retirements.
 """
 

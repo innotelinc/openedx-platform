@@ -1356,7 +1356,7 @@ def _is_single_login_exempt(user):
     authenticate as one user and would otherwise continually evict each other's
     sessions.
 
-    Exemptions are opt-in and default to empty, so behaviour is unchanged unless
+    Exemptions are opt-in and default to empty, so behavior is unchanged unless
     configured:
 
     * ``SINGLE_LOGIN_EXEMPT_USERNAMES`` -- iterable of exact usernames.

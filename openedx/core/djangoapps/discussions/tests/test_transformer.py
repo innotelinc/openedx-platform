@@ -12,7 +12,7 @@ from xmodule.modulestore.tests.factories import BlockFactory, CourseFactory
 
 class DiscussionsTopicLinkTransformerTestCase(TransformerRegistryTestMixin, ModuleStoreTestCase):
     """
-    Tests behaviour of BlockCompletionTransformer
+    Tests behavior of BlockCompletionTransformer
     """
     TRANSFORMER_CLASS_TO_TEST = DiscussionsTopicLinkTransformer
 

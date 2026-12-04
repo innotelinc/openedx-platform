@@ -213,7 +213,7 @@ if AWS_SECRET_ACCESS_KEY == "":  # noqa: F405
     AWS_SECRET_ACCESS_KEY = None
 
 # these variable already exists in cms with `private` value. django-storages starting `1.10.1`
-# does not set acl values till 1.9.1 default-acl is `public-read`. To maintain the behaviour
+# does not set acl values till 1.9.1 default-acl is `public-read`. To maintain the behavior
 # same with upcoming version setting it to `public-read`.
 AWS_DEFAULT_ACL = 'public-read'
 AWS_BUCKET_ACL = AWS_DEFAULT_ACL

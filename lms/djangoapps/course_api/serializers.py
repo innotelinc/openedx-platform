@@ -64,7 +64,7 @@ class _AbsolutMediaSerializer(_MediaSerializer):  # pylint: disable=abstract-met
         field = AbsoluteURLField()
 
         # In order to use the AbsoluteURLField to have the same
-        # behaviour what ImageSerializer provides, we need to set
+        # behavior what ImageSerializer provides, we need to set
         # the request for the field
         field._context = {"request": self.context.get("request")}  # pylint: disable=protected-access
 

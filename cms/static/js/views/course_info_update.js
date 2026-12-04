@@ -189,7 +189,7 @@ function(CodeMirror, ModalUtils, DateUtils, HtmlUtils, CourseInfoHelper, Validat
 
         onCancel: function(event) {
             event.preventDefault();
-            // Since we're cancelling, the model should be using it's previous attributes
+            // Since we're canceling, the model should be using it's previous attributes
             var targetModel = this.eventModel(event);
             targetModel.set(targetModel.previousAttributes());
             this.validateModel(targetModel);

@@ -75,7 +75,7 @@ _USAGE_KEY_PATH_PARAMETER = OpenApiParameter(
 
 # ADR 0036 — declare the ``?view=minimal`` preset in the OpenAPI schema so
 # consumers (Swagger UI, generated SDK clients) can discover it. Only the
-# ``retrieve`` action honours this parameter today.
+# ``retrieve`` action honors this parameter today.
 _VIEW_QUERY_PARAMETER = OpenApiParameter(
     name="view",
     description=(
@@ -275,7 +275,7 @@ class XblockViewSet(StandardizedErrorMixin, viewsets.ViewSet):
         """
         Retrieve an xblock by its usage key.
 
-        ADR 0036 — honours ``?view=minimal``; everything else is delegated to
+        ADR 0036 — honors ``?view=minimal``; everything else is delegated to
         ``retrieve_xblock_response`` (which keeps its legacy ``?fields=`` /
         ``?fields=ancestorInfo`` / ``?fields=customReadToken`` semantics).
         """

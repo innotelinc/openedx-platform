@@ -100,7 +100,7 @@ class UserRetirementStatusAdmin(admin.ModelAdmin):
 
     def retirement_actions(self, obj):
         """
-        Creates the HTML button in the admin for cancelling retirements,
+        Creates the HTML button in the admin for canceling retirements,
         but only if the row is in the right state.
         """
         try:

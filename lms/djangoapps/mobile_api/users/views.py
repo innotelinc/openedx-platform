@@ -283,7 +283,7 @@ class UserCourseEnrollmentsList(generics.ListAPIView):
 
         In v4 we added to the response primary object. Primary object contains the latest user's enrollment
         or course where user has the latest progress. Primary object has been cut from user's
-        enrolments array and inserted into separated section with key `primary`.
+        enrollments array and inserted into separated section with key `primary`.
 
     **Example Request**
 
@@ -548,9 +548,9 @@ class UserEnrollmentsStatus(views.APIView):
     """
     **Use Case**
 
-        Get information about user's enrolments status.
+        Get information about user's enrollments status.
 
-        Returns active enrolment status if user was enrolled for the course
+        Returns active enrollment status if user was enrolled for the course
         less than 30 days ago or has progressed in the course in the last 30 days.
         Otherwise, the registration is considered inactive.
 
@@ -563,18 +563,18 @@ class UserEnrollmentsStatus(views.APIView):
 
     **Response Values**
 
-        If the request for information about the user's enrolments is successful, the
+        If the request for information about the user's enrollments is successful, the
         request returns an HTTP 200 "OK" response.
 
         The HTTP 200 response has the following values.
 
         * course_id (str): The course id associated with the user's enrollment.
         * course_name (str): The course name associated with the user's enrollment.
-        * recently_active (bool): User's course enrolment status.
+        * recently_active (bool): User's course enrollment status.
 
 
         The HTTP 200 response contains a list of dictionaries that contain info
-        about each user's enrolment status.
+        about each user's enrollment status.
 
     **Example Response**
 
@@ -626,7 +626,7 @@ class UserEnrollmentsStatus(views.APIView):
         course_ids: Set[CourseLocator],  # noqa: UP006
     ) -> List[Dict[str, bool]]:  # noqa: UP006
         """
-        Builds list with dictionaries with user's enrolments statuses.
+        Builds list with dictionaries with user's enrollments statuses.
         """
         user = get_object_or_404(User, username=username)
         user_enrollments = (

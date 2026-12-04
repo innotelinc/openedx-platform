@@ -26,7 +26,7 @@ def should_send_enrollment_email():
     return ENROLLMENT_CONFIRMATION_EMAIL.is_enabled()
 
 
-# Waffle flag to enable control redirecting after enrolment.
+# Waffle flag to enable control redirecting after enrollment.
 # .. toggle_name: student.redirect_to_courseware_after_enrollment
 # .. toggle_implementation: WaffleSwitch
 # .. toggle_default: False

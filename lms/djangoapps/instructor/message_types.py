@@ -43,7 +43,7 @@ class AllowedEnroll(BaseMessageType):
 
 class AllowedUnenroll(BaseMessageType):
     """
-    A message for _unregistered_ learners who had their invitation to a course cancelled.
+    A message for _unregistered_ learners who had their invitation to a course canceled.
     """
     APP_LABEL = 'instructor'
 

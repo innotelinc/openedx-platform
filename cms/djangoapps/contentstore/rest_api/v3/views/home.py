@@ -16,7 +16,7 @@ to apply the FC-0118 ADRs:
     The ``list`` action returns a wide ``StudioHomeSerializer`` payload with
     ~25 top-level keys; clients that only need a subset can request it
     explicitly. The flat-list ``courses`` and ``libraries`` actions are
-    out of scope (single-key dict around a list) and do not honour
+    out of scope (single-key dict around a list) and do not honor
     ``?fields=``.
   * ADR 0034 – already compliant. ``authentication_classes`` is
     ``(JwtAuthentication, SessionAuthenticationAllowInactiveUser)`` —

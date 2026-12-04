@@ -63,7 +63,7 @@ class CourseMasquerade:
 
     def __setstate__(self, state):
         """
-        Ensure that all attributes are initialised when unpickling CourseMasquerade objects.
+        Ensure that all attributes are initialized when unpickling CourseMasquerade objects.
 
         Users might still have CourseMasquerade objects from older versions of the code in their
         session.  These old objects might not have all attributes set, possibly resulting in

@@ -238,7 +238,7 @@ class CourseGrader(metaclass=abc.ABCMeta):
 class WeightedSubsectionsGrader(CourseGrader):
     """
     This grader takes a list of tuples containing (grader, category_name, weight) and computes
-    a final grade by totalling the contribution of each sub grader and multiplying it by the
+    a final grade by totaling the contribution of each sub grader and multiplying it by the
     given weight. For example, the sections may be
 
     [ (homeworkGrader, "Homework", 0.15), (labGrader, "Labs", 0.15), (midtermGrader, "Midterm", 0.30),

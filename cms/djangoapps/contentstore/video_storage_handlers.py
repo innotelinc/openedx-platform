@@ -115,7 +115,7 @@ class StatusDisplayStrings:
     _UPLOAD_COMPLETED = gettext_noop("Uploaded")
     # Translators: This is the status for a video that the servers have failed to process
     _FAILED = gettext_noop("Failed")
-    # Translators: This is the status for a video that is cancelled during upload by user
+    # Translators: This is the status for a video that is canceled during upload by user
     _CANCELLED = gettext_noop("Cancelled")
     # Translators: This is the status for a video which has failed
     # due to being flagged as a duplicate by an external or internal CMS

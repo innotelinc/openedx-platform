@@ -253,7 +253,7 @@ class EnterpriseLogoutTests(TestCase):
     Tests for LogoutView._is_enterprise_target.
 
     Relocated here from ``openedx/features/enterprise_support/tests/`` when that package
-    moved to edx-enterprise (ENT-11576). The behaviour is the LMS's own: the target is
+    moved to edx-enterprise (ENT-11576). The behavior is the LMS's own: the target is
     matched by a regex over the redirect path, and ``logout.html`` branches on the
     result. Nothing in this path consults the enterprise app, so the original's enterprise
     API mocks, customer fixtures and learner factory are not reproduced.

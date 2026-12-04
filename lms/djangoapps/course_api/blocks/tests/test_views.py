@@ -169,14 +169,14 @@ class TestBlocksView(SharedModuleStoreTestCase):
 
     def test_not_authenticated_non_public_course_with_other_username(self):
         """
-        Verify behaviour when accessing course blocks of a non-public course for another user anonymously.
+        Verify behavior when accessing course blocks of a non-public course for another user anonymously.
         """
         self.client.logout()
         self.verify_response(403)
 
     def test_not_authenticated_non_public_course_with_all_blocks(self):
         """
-        Verify behaviour when accessing all course blocks of a non-public course anonymously.
+        Verify behavior when accessing all course blocks of a non-public course anonymously.
         """
         self.client.logout()
         self.query_params.pop('username')
@@ -185,7 +185,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
 
     def test_not_authenticated_non_public_course_with_blank_username(self):
         """
-        Verify behaviour when accessing course blocks of a non-public course for anonymous user anonymously.
+        Verify behavior when accessing course blocks of a non-public course for anonymous user anonymously.
         """
         self.client.logout()
         self.query_params['username'] = ''
@@ -194,7 +194,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
     @mock.patch("lms.djangoapps.course_api.blocks.forms.permissions.is_course_public", Mock(return_value=True))
     def test_not_authenticated_public_course_with_other_username(self):
         """
-        Verify behaviour when accessing course blocks of a public course for another user anonymously.
+        Verify behavior when accessing course blocks of a public course for another user anonymously.
         """
         self.client.logout()
         self.verify_response(403)
@@ -202,7 +202,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
     @mock.patch("lms.djangoapps.course_api.blocks.forms.permissions.is_course_public", Mock(return_value=True))
     def test_not_authenticated_public_course_with_all_blocks(self):
         """
-        Verify behaviour when accessing all course blocks of a public course anonymously.
+        Verify behavior when accessing all course blocks of a public course anonymously.
         """
         self.client.logout()
         self.query_params.pop('username')
@@ -213,7 +213,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
     @mock.patch("lms.djangoapps.course_api.blocks.forms.permissions.is_course_public", Mock(return_value=True))
     def test_not_authenticated_public_course_with_blank_username(self, get_course_assignment_mock: MagicMock) -> None:
         """
-        Verify behaviour when accessing course blocks of a public course for anonymous user anonymously.
+        Verify behavior when accessing course blocks of a public course for anonymous user anonymously.
         """
         self.client.logout()
         self.query_params['username'] = ''
@@ -221,7 +221,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
 
     def test_not_enrolled_non_public_course(self):
         """
-        Verify behaviour when accessing course blocks for a non-public course as a user not enrolled in course.
+        Verify behavior when accessing course blocks for a non-public course as a user not enrolled in course.
         """
         CourseEnrollment.unenroll(self.user, self.course_key)
         self.verify_response(403)
@@ -229,7 +229,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
     @mock.patch("lms.djangoapps.course_api.blocks.forms.permissions.is_course_public", Mock(return_value=True))
     def test_not_enrolled_public_course(self):
         """
-        Verify behaviour when accessing course blocks for a public course as a user not enrolled in course.
+        Verify behavior when accessing course blocks for a public course as a user not enrolled in course.
         """
         self.query_params['username'] = ''
         CourseEnrollment.unenroll(self.user, self.course_key)
@@ -238,7 +238,7 @@ class TestBlocksView(SharedModuleStoreTestCase):
     @mock.patch("lms.djangoapps.course_api.blocks.forms.permissions.is_course_public", Mock(return_value=True))
     def test_public_course_all_blocks_and_empty_username(self):
         """
-        Verify behaviour when specifying both all_blocks and username='', and ensure the response is not cached.
+        Verify behavior when specifying both all_blocks and username='', and ensure the response is not cached.
         """
         self.query_params['username'] = ''
         self.query_params['all_blocks'] = True

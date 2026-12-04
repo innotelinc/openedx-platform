@@ -320,7 +320,7 @@ def _studio_wrap_xblock(xblock, view, frag, context, display_name_only=False):
         can_add = context.get('can_add', True)
         can_move = context.get('can_move', True)
         # Set by block.py as an already-final boolean. Default True so callers
-        # that don't set it preserve pre-RBAC behaviour (matching can_edit).
+        # that don't set it preserve pre-RBAC behavior (matching can_edit).
         can_manage_tags = context.get('can_manage_tags', True)
         root_upstream_link = UpstreamLink.try_get_for_block(root_xblock, log_error=False)
         upstream_link = UpstreamLink.try_get_for_block(xblock, log_error=False)
@@ -374,7 +374,7 @@ def _studio_wrap_xblock(xblock, view, frag, context, display_name_only=False):
             'is_course': is_course,
             'tags_count': tags_count,
             # Set by block.py as an already-final boolean. Defaults True so
-            # callers that don't set it preserve pre-RBAC behaviour (the "Edit
+            # callers that don't set it preserve pre-RBAC behavior (the "Edit
             # Title" affordance was historically always available, including for
             # imported components).
             'can_edit_title': context.get('can_edit_title', True),

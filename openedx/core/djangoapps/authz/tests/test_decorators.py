@@ -146,7 +146,7 @@ class AuthzPermissionRequiredDecoratorTests(TestCase):
 class UserHasCoursePermissionTests(TestCase):
     """
     Tests for user_has_course_permission, focused on the ``default_fallback``
-    behaviour: the value returned when AuthZ is disabled for the course and no
+    behavior: the value returned when AuthZ is disabled for the course and no
     ``legacy_permission`` grant applies.
     """
 
@@ -174,7 +174,7 @@ class UserHasCoursePermissionTests(TestCase):
     def test_flag_off_no_legacy_respects_default_fallback_true(self):
         """
         Flag off and no legacy_permission: passing default_fallback=True returns
-        True, preserving pre-RBAC behaviour for affordances with no legacy
+        True, preserving pre-RBAC behavior for affordances with no legacy
         concept (e.g. tag management).
         """
         with patch(self.ENABLE_AUTHZ_PATH, return_value=False):

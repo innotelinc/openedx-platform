@@ -159,7 +159,7 @@ def test_secure_token(param_delta: dict, expected_validation: bool):
 
 def test_private_get_secure_token_for_xblock_handler():
     """
-    Confirms function behaviour has not changed and is giving the same token for same inputs
+    Confirms function behavior has not changed and is giving the same token for same inputs
     If these tokens change, this will invalidate some or all of the tokens handed out to learners
     """
     with freeze_time(datetime.datetime(2021, 1, 27, 0, 0, 0, tzinfo=datetime.timezone.utc)):  # noqa: UP017

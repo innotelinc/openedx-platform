@@ -74,7 +74,7 @@ def user_has_course_permission(
     no ``legacy_permission`` grant applies. It defaults to ``False`` (deny), but
     callers guarding an affordance that has no legacy-permission concept and was
     historically always available (e.g. tag management) can pass ``True`` to
-    preserve that pre-RBAC behaviour without a separate flag check.
+    preserve that pre-RBAC behavior without a separate flag check.
     """
     if enable_authz_course_authoring(course_key):
         # If AuthZ is enabled for this course, check the permission via AuthZ only.

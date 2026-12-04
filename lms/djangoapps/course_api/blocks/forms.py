@@ -109,7 +109,7 @@ class BlockListGetForm(Form):
         """
         Return cleaned username.
 
-        Overrides the default behaviour that maps an empty string to None. This
+        Overrides the default behavior that maps an empty string to None. This
         allows us to differentiate between no username being provided (None) vs
         an empty username being provided ('').
         """

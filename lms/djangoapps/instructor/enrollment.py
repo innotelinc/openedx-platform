@@ -309,7 +309,7 @@ def reset_student_attempts(
     To build the module_state_key 'problem/' and course information will be appended to `problem_to_reset`.
     `delete_module`: Instead of resetting attempts, delete the learner's StudentModule
     `emit_signals_and_events`: If this is False, don't fire django signals or emit events. This is intended for
-                               the case where we are calling this function many times, and want to handle the signalling
+                               the case where we are calling this function many times, and want to handle the signaling
                                and eventing at a bulk level rather than firing every individual call to this function
 
     Raises:

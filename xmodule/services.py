@@ -157,7 +157,7 @@ class RebindUserService(Service):
     method. This has been refactored out into a service and lives in this module temporarily.
 
     TODO: Only the old LTI XBlock uses it in 2 places for LTI 2.0 integration. As the LTI XBlock is deprecated in
-    favour of the LTI Consumer XBlock, this should be removed when the LTI XBlock is removed.
+    favor of the LTI Consumer XBlock, this should be removed when the LTI XBlock is removed.
 
     Arguments:
         user (User) - A Django User object

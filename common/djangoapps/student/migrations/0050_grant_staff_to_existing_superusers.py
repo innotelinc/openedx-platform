@@ -3,7 +3,7 @@ Backfill ``is_staff`` for existing superusers.
 
 A new ``pre_save`` signal grants ``is_staff`` to any superuser saved from now
 on, but that does not touch superusers that already exist in the database. This
-one-time data migration grants staff access to those accounts so the behaviour
+one-time data migration grants staff access to those accounts so the behavior
 is consistent for old and new superusers alike.
 """
 

@@ -450,7 +450,7 @@ class AboutInfo:
     """
     # Bitwise Flags for where to index the information
     #
-    # ANALYSE - states that the property text contains content that we wish to be able to find matched within
+    # ANALYZE - states that the property text contains content that we wish to be able to find matched within
     #   e.g. "joe" should yield a result for "I'd like to drink a cup of joe"
     #
     # PROPERTY - states that the property text should be a property of the indexed document, to be returned with the
@@ -458,7 +458,7 @@ class AboutInfo:
     #   e.g. "joe" will only match on "joe"
     #
     # We are using bitwise flags because one may want to add the property to EITHER or BOTH parts of the index
-    #   e.g. university name is desired to be analysed, so that a search on "Oxford" will match
+    #   e.g. university name is desired to be analyzed, so that a search on "Oxford" will match
     #   property values "University of Oxford" and "Oxford Brookes University",
     #   but it is also a useful property, because within a (future) filtered search a user
     #   may have chosen to filter courses from "University of Oxford"

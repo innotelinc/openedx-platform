@@ -60,10 +60,10 @@ class Command(BaseCommand):
 
     def get_failed_enrollment_and_user_ids(self, course):
         """
-        Get list of all the enrolled users that failed the given course. This method will only consider paid enrolments.
+        Get list of all the enrolled users that failed the given course. This method will only consider paid enrollments.
 
         Arguments:
-            course (CourseOverview): Course overview instance whose failed enrolments should be returned.
+            course (CourseOverview): Course overview instance whose failed enrollments should be returned.
 
         Returns:
             (generator): An iterator with paginated user ids, each iteration will return 500 item list of user ids.

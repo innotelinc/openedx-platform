@@ -92,7 +92,7 @@
                     annotator.publish('annotationCreated', [annotation]);
                 };
 
-                // Remove the highlights if the edit is cancelled
+                // Remove the highlights if the edit is canceled
                 cancel = function() {
                     self.restoreSelection();
                     cleanup();

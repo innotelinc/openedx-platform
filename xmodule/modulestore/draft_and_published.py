@@ -126,7 +126,7 @@ class ModuleStoreDraftAndPublished(BranchSettingMixin, BulkOperationsMixin, meta
         """
         Wrapper around calls to fire the course_published signal
         Unless we're nested in an active bulk operation, this simply fires the signal
-        otherwise a publish will be signalled at the end of the bulk operation
+        otherwise a publish will be signaled at the end of the bulk operation
 
         Arguments:
             course_key - course_key to which the signal applies

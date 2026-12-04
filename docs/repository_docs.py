@@ -192,7 +192,7 @@ class RepositoryDocs:
             for label, rel_from_root in entries:
                 # Path relative to docs/decisions/ (where this file lives)
                 link = f'../references/docs/{rel_from_root}/index'
-                # Normalise to forward slashes
+                # Normalize to forward slashes
                 link = link.replace(os.sep, '/')
                 lines.append(f'* :doc:`{label} <{link}>`')
             lines.append('')

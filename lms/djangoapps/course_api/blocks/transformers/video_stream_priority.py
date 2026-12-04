@@ -50,7 +50,7 @@ class VideoBlockStreamPriorityTransformer(BlockStructureTransformer):
 
         For the encoded_videos dictionary, a field called stream_priority
         will be added to all the available video blocks. Client end can use this
-        value to prioritise streaming for different video formats.
+        value to prioritize streaming for different video formats.
         """
 
         for block_key in block_structure.topological_traversal(

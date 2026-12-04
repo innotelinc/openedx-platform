@@ -140,7 +140,7 @@ class HelperMixin:
         self, request
     ):  # pylint: disable=invalid-name
         """
-        Check the registration form username field behaviour with unicode values.
+        Check the registration form username field behavior with unicode values.
 
         The field could be empty or prefilled depending on whether ENABLE_UNICODE_USERNAME feature is disabled/enabled.
         """

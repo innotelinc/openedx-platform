@@ -48,7 +48,7 @@ class TestBulkWriteMixin(unittest.TestCase):  # pylint: disable=missing-class-do
 
 class TestBulkWriteMixinPreviousTransaction(TestBulkWriteMixin):
     """
-    Verify that opening and closing a transaction doesn't affect later behaviour.
+    Verify that opening and closing a transaction doesn't affect later behavior.
     """
     def setUp(self):
         super().setUp()

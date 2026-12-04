@@ -87,7 +87,7 @@ embedding the full subtree:
    }
 
 This preserves tree semantics while bounding response size.  The depth default and maximum
-MUST be documented and honoured via a ``?depth=N`` query parameter.
+MUST be documented and honored via a ``?depth=N`` query parameter.
 
 **Pattern B — Flat paginated child list (recommended when order/count matters more than
 structure)**
@@ -106,12 +106,12 @@ This separates structural navigation (tree) from bulk enumeration (paginated fla
 If a client requests a field that would expand a large child collection (e.g.
 ``?fields=children.student_view_data``), the server MUST NOT silently return all children
 unbounded.  Apply whichever pattern above is appropriate for the endpoint and document the
-behaviour in OpenAPI.  Returning HTTP 400 with a descriptive message is preferable to
+behavior in OpenAPI.  Returning HTTP 400 with a descriptive message is preferable to
 silently truncating or returning an oversized payload.
 
 The Course Blocks API (``/api/courses/v1/blocks/``) is the canonical reference case: it
 already supports ``?depth=N`` and ``requested_fields``.  Any extension of that API MUST
-continue to honour depth caps and MUST NOT add unbounded field expansions.
+continue to honor depth caps and MUST NOT add unbounded field expansions.
 
 Code example
 ============

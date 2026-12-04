@@ -10,7 +10,7 @@ Context
 -------
 
 Open edX APIs currently expose multiple endpoints that perform closely related operations with only
-minor variations in behaviour. Rather than consolidating these into a single parameterised resource,
+minor variations in behavior. Rather than consolidating these into a single parameterised resource,
 the platform has grown a proliferation of narrow, action-scoped URLs — each duplicating validation,
 permission-checking, and business logic from its siblings.
 

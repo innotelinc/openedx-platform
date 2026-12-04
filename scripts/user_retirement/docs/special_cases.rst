@@ -65,7 +65,7 @@ didn't work correctly but still indicated success, so the pipeline progressed
 all users into ``COMPLETED``.  Retirement APIs are designed to be idempotent,
 so this should be a no-op for stages already run for a given user.
 
-Cancelling a retirement
+Canceling a retirement
 ***********************
 
 Users who have recently requested account deletion but are still in the

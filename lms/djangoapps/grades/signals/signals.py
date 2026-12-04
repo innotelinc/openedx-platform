@@ -58,7 +58,7 @@ PROBLEM_WEIGHTED_SCORE_CHANGED = Signal()
 
 # Signal that indicates that a user's score for a problem has been published
 # for possible persistence and update.  Typically, most clients should listen
-# to the PROBLEM_WEIGHTED_SCORE_CHANGED signal instead, since that is signalled
+# to the PROBLEM_WEIGHTED_SCORE_CHANGED signal instead, since that is signaled
 # only after the problem's score is changed.
 # providing_args=[
 #         'block',  # Course block object

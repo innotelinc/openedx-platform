@@ -439,7 +439,7 @@ class S3Boto3TestCase(TestCase):
     @ddt.unpack
     def test_storage_without_global_default_acl_setting_and_bucket_acls(self, default_acl, output_acl):
         """
-        AWS_DEFAULT_ACL set to private and let bucket level acl overrides it behaviour.
+        AWS_DEFAULT_ACL set to private and let bucket level acl overrides it behavior.
         """
         name = 'test_storage_save.txt'
         content = ContentFile('new content')
@@ -468,7 +468,7 @@ class S3Boto3TestCase(TestCase):
     @ddt.data('public-read', 'private')
     def test_storage_passing_default_acl_as_none(self, input_acl):
         """
-        check bucket-level None behaviour with different AWS_DEFAULT_ACL
+        check bucket-level None behavior with different AWS_DEFAULT_ACL
         """
         with override_settings(AWS_DEFAULT_ACL=input_acl):
             name = 'test_storage_save231.txt'

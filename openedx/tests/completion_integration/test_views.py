@@ -60,7 +60,7 @@ class CompletionBatchTestCase(CompletionWaffleTestMixin, ModuleStoreTestCase):
         self.enrolled_user = UserFactory(username=self.ENROLLED_USERNAME)
         self.unenrolled_user = UserFactory(username=self.UNENROLLED_USERNAME)
 
-        # Enrol one user in the course
+        # Enroll one user in the course
         CourseEnrollmentFactory.create(user=self.enrolled_user, course_id=self.course.id)
 
         # Login the enrolled user by for all tests

@@ -1393,7 +1393,7 @@ def create_xblock_info(  # pylint: disable=too-many-statements
     if is_concise:
         if child_info and child_info.get("children", []):
             xblock_info["child_info"] = child_info
-        # Groups are labelled with their internal ids, rather than with the group name. Replace id with display name.
+        # Groups are labeled with their internal ids, rather than with the group name. Replace id with display name.
         group_display_name = get_split_group_display_name(xblock, course)
         xblock_info["display_name"] = (
             group_display_name if group_display_name else xblock_info["display_name"]

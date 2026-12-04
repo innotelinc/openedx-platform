@@ -62,7 +62,7 @@ log = logging.getLogger(__name__)
 # Regex to capture Content-Range header ranges.
 CONTENT_RE = re.compile(r"(?P<start>\d{1,11})-(?P<stop>\d{1,11})/(?P<end>\d{1,11})")
 
-# How long to remember a finished chunked upload, so a repeat of its last chunk is recognised.
+# How long to remember a finished chunked upload, so a repeat of its last chunk is recognized.
 COMPLETED_UPLOAD_TIMEOUT = 60 * 60
 
 STATUS_FILTERS = user_tasks_settings.USER_TASKS_STATUS_FILTERS
@@ -244,7 +244,7 @@ def _write_chunk(request, courselike_key):  # pylint: disable=too-many-statement
             storage_path = course_import_export_storage.save('olx_import/' + filename, django_file)
         # The archive now lives in storage; the import task downloads it into its own
         # working directory, so this staging copy is no longer needed. Record the upload
-        # as finished first, so a repeat of this last chunk is still recognised once the
+        # as finished first, so a repeat of this last chunk is still recognized once the
         # staging file is gone.
         cache.set(completed_upload_key, int(content_range['end']), COMPLETED_UPLOAD_TIMEOUT)
         remove_course_import_working_dir(course_dir)

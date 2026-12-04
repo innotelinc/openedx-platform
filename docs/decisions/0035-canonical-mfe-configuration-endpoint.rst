@@ -20,7 +20,7 @@ backing ADR. The ``lms.djangoapps.mfe_config_api`` app therefore now exposes two
 overlapping configuration endpoints with no documented statement of which is
 canonical, while the original endpoint is already on a formal deprecation path
 (``[DEPR]: MFE runtime config API``, #37255, also tracked at #37210, targeting the
-Verawood (2026-04) named release). The exact code is summarised under
+Verawood (2026-04) named release). The exact code is summarized under
 `Relevance in edx-platform`_.
 
 Two problems follow from leaving this unstated:

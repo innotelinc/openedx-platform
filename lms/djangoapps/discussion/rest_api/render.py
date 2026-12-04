@@ -24,7 +24,7 @@ def render_body(raw_body):
     This includes the following steps:
 
     * Convert Markdown to HTML
-    * Sanitise HTML using nh3
+    * Sanitize HTML using nh3
 
     Note that this does not prevent Markdown syntax inside a MathJax block from
     being processed, which the forums JavaScript code does.

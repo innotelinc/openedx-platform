@@ -92,7 +92,7 @@ class AccessTokenExchangeForm(forms.Form):
 
     def _clean_fields(self):
         """
-        Overriding the default cleaning behaviour to exit early on errors
+        Overriding the default cleaning behavior to exit early on errors
         instead of validating each field.
         """
         try:
@@ -102,7 +102,7 @@ class AccessTokenExchangeForm(forms.Form):
 
     def _clean_form(self):
         """
-        Overriding the default cleaning behaviour for a shallow error dict.
+        Overriding the default cleaning behavior for a shallow error dict.
         """
         try:
             super()._clean_form()

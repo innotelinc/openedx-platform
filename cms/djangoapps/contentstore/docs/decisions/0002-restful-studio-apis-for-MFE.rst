@@ -37,7 +37,7 @@ MFEs.
 The existing views can be kept as-is, and only the authentication layer will be
 changed. These APIs can be versioned as v0 since the format of these APIs can be
 changed to better suit MFEs in future revisions, and might potentially be
-organised differently in the future.
+organized differently in the future.
 
 The first APIs to get this treatment are:
 

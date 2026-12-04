@@ -55,7 +55,7 @@ had not been enforcing what they promised to:
 * **test-js**: There are eight suites within test-js. Six of them work fine.
   But three of them--specifically the suites that test code built by Webpack--
   have not been running for some unknown amount of time. The Webpack test build
-  has been failing without signalling that the test suite should fail,
+  has been failing without signaling that the test suite should fail,
   both preventing the tests from runnning and preventing anyone from noticing
   that the tests weren't running.
 

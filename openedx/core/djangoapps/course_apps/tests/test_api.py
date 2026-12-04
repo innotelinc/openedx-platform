@@ -71,7 +71,7 @@ class CourseAppsPythonAPITest(TestCase):
     @ddt.data(True, False)
     def test_set_plugin_enabled(self, enabled, get_plugin):
         """
-        Test the behaviour of set_course_app_enabled.
+        Test the behavior of set_course_app_enabled.
         """
         CourseApp = make_test_course_app(is_available=True)
         get_plugin.return_value = CourseApp

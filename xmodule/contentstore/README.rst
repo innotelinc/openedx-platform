@@ -454,7 +454,7 @@ This is a direct consequence of `Independent lifecycles`_: because there is no l
 between assets and the blocks referencing them, usage can only ever be recomputed, and only
 ever approximated. A replacement backend that recorded references at authoring time could make
 this exact, cheap, and safe to delete against — worth treating as a feature to gain rather than
-behaviour to port.
+behavior to port.
 
 The ``assetstore`` dead end
 ***************************
@@ -610,7 +610,7 @@ list-repr-index-4 encoding.
 The Files & Uploads endpoint asks for skip/limit pagination, sort by upload date or by display
 name with a *locale-aware case-insensitive collation*, plus regex text search and content-type
 filters. All of that currently rides on Mongo queries and indexes built in ``ensure_indexes``.
-Reproducing the collation behaviour on MySQL needs deliberate column collation choices (note
+Reproducing the collation behavior on MySQL needs deliberate column collation choices (note
 ``openedx_django_lib`` already provides ``MultiCollationTextField`` and
 ``case_insensitive_char_field`` for exactly this reason).
 

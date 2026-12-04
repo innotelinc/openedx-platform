@@ -683,7 +683,7 @@ class TestXBlockViewHandlerHeaderActionsAuthz(ItemTest):
         When enable_authz_course_authoring is off, both can_edit (legacy WRITE
         fallback) and can_manage_tags (defaults True) are permissive, so the
         ``can_edit or can_manage_tags`` gate is True and the div must be present.
-        Preserves existing behaviour for courses not yet on the authz rollout.
+        Preserves existing behavior for courses not yet on the authz rollout.
         """
         with patch(self.AUTHZ_FLAG_PATH, return_value=False):
             html = self._get_container_preview_html()
@@ -818,7 +818,7 @@ class TestXBlockViewHandlerManageTagsAuthz(ItemTest):
         ``use_tagging and can_manage_tags``
 
     So the "Manage Tags" link is shown when tagging is enabled and either the
-    authz flag is off (preserving existing behaviour) or the flag is on and the
+    authz flag is off (preserving existing behavior) or the flag is on and the
     user holds the permission.
 
     The outer ``header-actions`` div opens on ``can_edit or can_manage_tags``.
@@ -898,7 +898,7 @@ class TestXBlockViewHandlerManageTagsAuthz(ItemTest):
         When enable_authz_course_authoring is off, can_manage_tags defaults to
         True, so the ``use_tagging and can_manage_tags`` clause is True and the
         "Manage Tags" link must be present (tagging is enabled in the test
-        environment).  Preserves existing behaviour for courses not yet on the
+        environment).  Preserves existing behavior for courses not yet on the
         authz rollout.
         """
         with patch(self.AUTHZ_FLAG_PATH, return_value=False):

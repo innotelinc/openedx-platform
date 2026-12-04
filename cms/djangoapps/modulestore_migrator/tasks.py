@@ -589,7 +589,7 @@ def bulk_migrate_from_modulestore(
     status.increment_completed_steps()
 
     try:  # pylint: disable=too-many-nested-blocks
-        # Cancelling old tasks
+        # Canceling old tasks
         status.set_state(MigrationStep.CANCELLING_OLD.value)
         _cancel_old_tasks(
             [x.source for x in source_data_list],

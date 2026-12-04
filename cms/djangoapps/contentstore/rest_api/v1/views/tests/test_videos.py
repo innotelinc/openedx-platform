@@ -305,7 +305,7 @@ class VideoDownloadViewTest(CourseTestCase):
         """
         ``VideoDownloadView`` is wired up with a per-user rate-limiting
         throttle, sourced from the ``VIDEO_DOWNLOAD_RATE_LIMIT`` setting.
-        The throttle behaviour itself is DRF's responsibility; we just
+        The throttle behavior itself is DRF's responsibility; we just
         confirm the throttle is attached and the rate is non-null.
         """
         from cms.djangoapps.contentstore.rest_api.v1.views.videos import (

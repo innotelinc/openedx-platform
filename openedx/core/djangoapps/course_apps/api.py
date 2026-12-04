@@ -31,7 +31,7 @@ def is_course_app_enabled(course_key: CourseKey, app_id: str) -> bool:
         course_app = CourseAppsPluginManager.get_plugin(app_id)
         is_enabled = course_app.is_enabled(course_key)
         # If the status doesn't exist it means this is an existing course so
-        # dispatch an initialisation signal to make sure the next request is
+        # dispatch an initialization signal to make sure the next request is
         # direct from the database.
         COURSE_APP_STATUS_INIT.send(
             sender=app_id,

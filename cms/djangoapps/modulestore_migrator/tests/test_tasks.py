@@ -1557,7 +1557,7 @@ class TestMigrateFromModulestore(ModuleStoreTestCase):
         self.assertEqual(status1.user, self.user)  # noqa: PT009
         self.assertEqual(status2.user, other_user)  # noqa: PT009
 
-        # The first task should not be cancelled since it's from a different user
+        # The first task should not be canceled since it's from a different user
         self.assertNotEqual(status1.state, UserTaskStatus.CANCELED)  # noqa: PT009
 
     @patch("cms.djangoapps.modulestore_migrator.tasks._import_assets")

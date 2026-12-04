@@ -207,7 +207,7 @@ class TestActivateAccount(TestCase):
         """
         Verify that when the AuthN MFE is disabled, an unauthenticated user activating
         with a valid next URL is sent to the legacy login page with that URL preserved
-        as the `next` parameter, rather than having it dropped in favour of the
+        as the `next` parameter, rather than having it dropped in favor of the
         dashboard. The legacy login page renders the activation message itself.
         """
         self._assert_user_active_state(expected_active_state=False)

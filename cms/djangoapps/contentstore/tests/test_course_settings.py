@@ -445,7 +445,7 @@ class CourseDetailsViewTest(CourseTestCase, MilestonesTestCaseMixin):
         This test ensures that the entrance milestone is not deactivated after
         course details are saves without pre-requisite courses active.
 
-        The test was implemented after a bug fixing, correcting the behaviour
+        The test was implemented after a bug fixing, correcting the behavior
         that every time course details were saved,
         if there wasn't any pre-requisite course in the POST
         the view just deleted all the pre-requisite courses, including entrance exam,

@@ -307,7 +307,7 @@ function($, _, Backbone, gettext, BasePage,
         renderAddXBlockComponents: function() {
             var self = this;
             // When rendered inside the authoring MFE iframe, add buttons are normally rendered
-            // natively by the MFE, so the legacy add-button widgets must not be initialised here.
+            // natively by the MFE, so the legacy add-button widgets must not be initialized here.
             // Content experiments (split_test) are the exception: the MFE renders no add buttons
             // for them, because each group needs its own set of buttons next to its children,
             // which only this page can place. The rest of that flow is already iframe-aware --

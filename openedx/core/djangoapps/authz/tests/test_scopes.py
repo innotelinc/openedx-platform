@@ -8,7 +8,7 @@ rather than mocking the scope lookup -- so they cover the concrete
 platform-glob grant lands in the right scope class (the seeded ``course_editor``
 role carries ``courses.view_course``).
 
-The unit-level filtering behaviour of the search *adapters* over these helpers
+The unit-level filtering behavior of the search *adapters* over these helpers
 (``omit_orgs`` handling, string serialization, fail-open on ``DatabaseError``)
 lives with the search app, in
 ``openedx.core.djangoapps.content.search.tests.test_models``.

@@ -477,10 +477,10 @@ class CourseListSearchViewTest(CourseApiTestViewMixin, ModuleStoreTestCase, Sear
     def test_count_item_pagination_with_search_term_and_filter(self):
         """
         Test count items in pagination for api courses list
-        with search_term and filter by organisation -
+        with search_term and filter by organization -
         class CourseListView
         """
-        # Create 25 new courses with two different organisations
+        # Create 25 new courses with two different organizations
         [self.create_and_index_course("Org_N", f"new_{number}") for number in range(10)]  # pylint: disable=expression-not-assigned
         [self.create_and_index_course("Org_X", f"new_{number}") for number in range(15)]  # pylint: disable=expression-not-assigned
         response = self.verify_response(params={"org": "Org_X", "search_term": "new"})

@@ -104,7 +104,7 @@ Implementation requirements:
   causes, and remediation steps — but dereference-ability is not a requirement for the initial
   rollout. Clients must treat ``type`` as an opaque string and never rely on HTTP-fetching it at
   runtime.
-* Error responses must respect the content type signalled by the request. The platform must not
+* Error responses must respect the content type signaled by the request. The platform must not
   produce HTML error pages when the request used JSON (i.e. when ``Content-Type: application/json``
   or ``Accept: application/json`` was sent). The platform-level DRF exception handler must catch
   exceptions that would otherwise produce Django's default HTML error page and return a JSON body

@@ -1,62 +1,21 @@
 {
   "version": 1,
   "findings": {
-    ".github/workflows/add-depr-ticket-to-depr-board.yml": {
-      "labelled": 1
-    },
     "cms/djangoapps/contentstore/courseware_index.py": {
-      "analyse": 20,
-      "analysed": 3
-    },
-    "cms/djangoapps/contentstore/docs/decisions/0002-restful-studio-apis-for-MFE.rst": {
-      "organised": 1
-    },
-    "cms/djangoapps/contentstore/management/commands/tests/test_reindex_courses.py": {
-      "cancelled": 1
-    },
-    "cms/djangoapps/contentstore/rest_api/v1/views/tests/test_videos.py": {
-      "behaviour": 1
-    },
-    "cms/djangoapps/contentstore/rest_api/v1/views/xblock.py": {
-      "honours": 2
-    },
-    "cms/djangoapps/contentstore/rest_api/v3/views/home.py": {
-      "honour": 1
-    },
-    "cms/djangoapps/contentstore/tests/test_course_settings.py": {
-      "behaviour": 1
-    },
-    "cms/djangoapps/contentstore/tests/test_video_utils.py": {
-      "behaviour": 2
+      "analyse": 19,
+      "analysed": 2
     },
     "cms/djangoapps/contentstore/video_storage_handlers.py": {
-      "cancelled": 2
-    },
-    "cms/djangoapps/contentstore/views/block.py": {
-      "behaviour": 2
-    },
-    "cms/djangoapps/contentstore/views/import_export.py": {
-      "recognised": 2
-    },
-    "cms/djangoapps/contentstore/views/preview.py": {
-      "behaviour": 2
+      "cancelled": 1
     },
     "cms/djangoapps/contentstore/views/tests/test_block.py": {
-      "behaviour": 3,
       "recognise": 1
     },
     "cms/djangoapps/contentstore/xblock_storage_handlers/view_handlers.py": {
-      "labelled": 1,
       "recognise": 1
     },
-    "cms/djangoapps/modulestore_migrator/rest_api/v1/views.py": {
-      "cancelled": 1
-    },
     "cms/djangoapps/modulestore_migrator/tasks.py": {
-      "cancelling": 2
-    },
-    "cms/djangoapps/modulestore_migrator/tests/test_tasks.py": {
-      "cancelled": 1
+      "cancelling": 1
     },
     "cms/static/js/spec/views/move_xblock_spec.js": {
       "cancelled": 1
@@ -64,41 +23,8 @@
     "cms/static/js/spec/views/pages/course_outline_spec.js": {
       "cancelled": 2
     },
-    "cms/static/js/spec/views/xblock_string_field_editor_spec.js": {
-      "cancelled": 1
-    },
-    "cms/static/js/views/course_info_update.js": {
-      "cancelling": 1
-    },
-    "cms/static/js/views/pages/container.js": {
-      "initialised": 1
-    },
     "cms/static/js/views/utils/move_xblock_utils.js": {
       "cancelled": 1
-    },
-    "common/djangoapps/student/helpers.py": {
-      "behaviour": 1
-    },
-    "common/djangoapps/student/migrations/0050_grant_staff_to_existing_superusers.py": {
-      "behaviour": 1
-    },
-    "common/djangoapps/student/models/user.py": {
-      "behaviour": 1
-    },
-    "common/djangoapps/student/tests/test_activate_account.py": {
-      "favour": 1
-    },
-    "common/djangoapps/student/tests/test_receivers.py": {
-      "behaviour": 1
-    },
-    "common/djangoapps/student/toggles.py": {
-      "enrolment": 1
-    },
-    "common/djangoapps/third_party_auth/lti.py": {
-      "behaviour": 1
-    },
-    "common/djangoapps/third_party_auth/tests/specs/base.py": {
-      "behaviour": 1
     },
     "common/static/js/vendor/CodeMirror/codemirror.js": {
       "signalling": 1
@@ -233,108 +159,17 @@
       "traveller": 1,
       "wilful": 1
     },
-    "docs/decisions/0021-fixing-quality-and-js-checks.rst": {
-      "signalling": 1
-    },
-    "docs/decisions/0024-course-component-types.rst": {
-      "behaviour": 2
-    },
-    "docs/decisions/0029-standardize-error-responses.rst": {
-      "signalled": 1
-    },
-    "docs/decisions/0031-merge-similar-endpoints.rst": {
-      "behaviour": 1
-    },
-    "docs/decisions/0035-canonical-mfe-configuration-endpoint.rst": {
-      "summarised": 1
-    },
-    "docs/decisions/0036-normalize-deeply-nested-json-apis.rst": {
-      "behaviour": 1,
-      "honour": 1,
-      "honoured": 1
-    },
-    "docs/decisions/0038-standardize-rest-api-url-structure.rst": {
-      "artefact": 1,
-      "behaviour": 1,
-      "labelled": 1
-    },
-    "docs/repository_docs.py": {
-      "normalise": 1
-    },
-    "lms/djangoapps/course_api/blocks/forms.py": {
-      "behaviour": 1
-    },
-    "lms/djangoapps/course_api/blocks/tests/test_views.py": {
-      "behaviour": 9
-    },
-    "lms/djangoapps/course_api/blocks/transformers/tests/test_block_completion.py": {
-      "behaviour": 4
-    },
-    "lms/djangoapps/course_api/blocks/transformers/video_stream_priority.py": {
-      "prioritise": 1
-    },
-    "lms/djangoapps/course_api/serializers.py": {
-      "behaviour": 1
-    },
-    "lms/djangoapps/course_api/tests/test_views.py": {
-      "organisation": 1,
-      "organisations": 1
-    },
-    "lms/djangoapps/courseware/masquerade.py": {
-      "initialised": 1
-    },
-    "lms/djangoapps/discussion/rest_api/render.py": {
-      "sanitise": 1
-    },
-    "lms/djangoapps/grades/management/commands/send_segment_events_for_failed_learners.py": {
-      "enrolments": 2
-    },
-    "lms/djangoapps/grades/signals/signals.py": {
-      "signalled": 1
-    },
     "lms/djangoapps/instructor/docs/references/instructor-v2-course-info-spec.yaml": {
       "cancelled": 1
-    },
-    "lms/djangoapps/instructor/enrollment.py": {
-      "signalling": 1
-    },
-    "lms/djangoapps/instructor/message_types.py": {
-      "cancelled": 1
-    },
-    "lms/djangoapps/instructor_task/rest_api/v1/tests/test_views.py": {
-      "cancelled": 2
     },
     "lms/djangoapps/instructor_task/rest_api/v1/views.py": {
       "cancelling": 1
     },
-    "lms/djangoapps/mobile_api/course_info/views.py": {
-      "organisation": 1
-    },
-    "lms/djangoapps/mobile_api/tests/test_milestones.py": {
-      "behaviours": 1
-    },
-    "lms/djangoapps/mobile_api/users/views.py": {
-      "enrolment": 3,
-      "enrolments": 4
-    },
-    "lms/djangoapps/teams/docs/decisions/0001-field-to-store-enabled-disabled-status.rst": {
-      "behaviour": 1
-    },
-    "lms/djangoapps/teams/toggles.py": {
-      "behaviour": 1
-    },
     "lms/envs/common.py": {
       "honour": 1
     },
-    "lms/envs/production.py": {
-      "behaviour": 1
-    },
     "lms/static/js/Markdown.Editor.js": {
-      "cancelled": 1,
       "cancelling": 1
-    },
-    "lms/static/js/edxnotes/plugins/caret_navigation.js": {
-      "cancelled": 1
     },
     "lms/static/js/learner_dashboard/spec/program_details_sidebar_view_spec.js": {
       "behaviour": 4,
@@ -348,123 +183,38 @@
     "lms/static/js/spec/edxnotes/plugins/caret_navigation_spec.js": {
       "cancelled": 2
     },
-    "lms/static/js/student_account/multiple_enterprise.js": {
-      "enrolment": 1
-    },
     "lms/templates/instructor/instructor_dashboard_2/send_email.html": {
       "cancelled": 1
     },
     "lms/templates/widgets/cookie-consent.html": {
       "initialise": 1
     },
-    "openedx/core/djangoapps/auth_exchange/forms.py": {
-      "behaviour": 2
-    },
-    "openedx/core/djangoapps/authz/decorators.py": {
-      "behaviour": 1
-    },
-    "openedx/core/djangoapps/authz/tests/test_decorators.py": {
-      "behaviour": 2
-    },
-    "openedx/core/djangoapps/authz/tests/test_scopes.py": {
-      "behaviour": 1
-    },
-    "openedx/core/djangoapps/content/search/tests/test_api.py": {
-      "behaviour": 1
-    },
-    "openedx/core/djangoapps/course_apps/api.py": {
-      "initialisation": 1
-    },
-    "openedx/core/djangoapps/course_apps/tests/test_api.py": {
-      "behaviour": 1
-    },
-    "openedx/core/djangoapps/discussions/tests/test_transformer.py": {
-      "behaviour": 1
-    },
     "openedx/core/djangoapps/notifications/email/tasks.py": {
       "cancelling": 1
-    },
-    "openedx/core/djangoapps/safe_sessions/middleware.py": {
-      "cancelled": 1
-    },
-    "openedx/core/djangoapps/site_configuration/__init__.py": {
-      "behavioural": 1
     },
     "openedx/core/djangoapps/user_api/accounts/forms.py": {
       "cancelled": 1
     },
     "openedx/core/djangoapps/user_api/accounts/tests/test_views.py": {
-      "behaviour": 1,
       "cancelled": 1
     },
     "openedx/core/djangoapps/user_api/accounts/views.py": {
       "cancelled": 1
     },
-    "openedx/core/djangoapps/user_api/admin.py": {
-      "cancelling": 1
-    },
     "openedx/core/djangoapps/user_api/management/commands/cancel_user_retirement_request.py": {
-      "cancelled": 4
-    },
-    "openedx/core/djangoapps/user_api/management/tests/test_cancel_retirement.py": {
       "cancelled": 3
     },
-    "openedx/core/djangoapps/user_authn/views/tests/test_logout.py": {
-      "behaviour": 1
-    },
-    "openedx/core/djangoapps/util/management/commands/reset_db.py": {
-      "behaviour": 1
-    },
-    "openedx/core/djangoapps/xblock/tests/test_utils.py": {
-      "behaviour": 1
-    },
-    "openedx/core/lib/request_utils.py": {
-      "behaviour": 1
+    "openedx/core/djangoapps/user_api/management/tests/test_cancel_retirement.py": {
+      "cancelled": 2
     },
     "openedx/core/lib/tests/test_request_utils.py": {
       "maths": 14
     },
-    "openedx/core/pytest_hooks.py": {
-      "behaviour": 1
-    },
-    "openedx/tests/completion_integration/test_views.py": {
-      "enrol": 1
-    },
-    "scripts/user_retirement/docs/special_cases.rst": {
-      "cancelling": 1
-    },
-    "xmodule/capa_block.py": {
-      "behaviour": 1
-    },
-    "xmodule/contentstore/README.rst": {
-      "behaviour": 2
-    },
-    "xmodule/graders.py": {
-      "totalling": 1
-    },
     "xmodule/js/spec/video/video_autoadvance_spec.js": {
       "behaviour": 1
     },
-    "xmodule/modulestore/__init__.py": {
-      "signalled": 1
-    },
-    "xmodule/modulestore/draft_and_published.py": {
-      "signalled": 1
-    },
-    "xmodule/modulestore/tests/test_split_modulestore.py": {
-      "behaviour": 1
-    },
-    "xmodule/modulestore/tests/test_split_modulestore_bulk_operations.py": {
-      "behaviour": 1
-    },
-    "xmodule/services.py": {
-      "favour": 1
-    },
     "xmodule/tests/test_content.py": {
       "humour": 2
-    },
-    "xmodule/x_module.py": {
-      "favour": 2
     }
   }
 }

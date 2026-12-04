@@ -158,7 +158,7 @@ class TestScheduledBulkEmailAPIViews(APITestCase, ModuleStoreTestCase):
         """
         Test case that verifies the functionality of the ModifyScheduledBulkEmailInstructorTask view.
 
-        This test verifies that, when a task schedule is cancelled, the data is in the correct state and that the task
+        This test verifies that, when a task schedule is canceled, the data is in the correct state and that the task
         is no longer returned with GET requests.
         """
         expected_task_output_msg = "Task revoked before running"
@@ -183,7 +183,7 @@ class TestScheduledBulkEmailAPIViews(APITestCase, ModuleStoreTestCase):
         for result in results:
             assert not result.get("id") == schedule_id
 
-        # verify the task status is REVOKED for the scheduled we cancelled
+        # verify the task status is REVOKED for the scheduled we canceled
         task = InstructorTask.objects.get(id=task_id)
         assert task.task_state == REVOKED
         assert json.loads(task.task_output).get("message") == expected_task_output_msg

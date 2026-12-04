@@ -1308,7 +1308,7 @@ class _ModuleSystemShim:
     def hostname(self):
         """
         Hostname of the site as set in the Django settings `LMS_BASE`
-        Deprecated in favour of direct import of `django.conf.settings`
+        Deprecated in favor of direct import of `django.conf.settings`
         """
         warnings.warn(
             "runtime.hostname is deprecated. Please use `LMS_BASE` from `django.conf.settings`.",
@@ -1323,7 +1323,7 @@ class _ModuleSystemShim:
         A function that was used to bind modules initialized by AnonymousUsers to real users. Mainly used
         by the LTI Block to connect the right users with the requests from LTI tools.
 
-        Deprecated in favour of the "rebind_user" service.
+        Deprecated in favor of the "rebind_user" service.
         """
         warnings.warn(
             "rebind_noauth_module_to_user is deprecated. Please use the 'rebind_user' service instead.",

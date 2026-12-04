@@ -130,7 +130,7 @@ class MobileAPIMilestonesMixin:
         """
         Verifies the response depending on ALLOW_ACCESS_TO_MILESTONE_COURSE
 
-        Since different endpoints will have different behaviours towards milestones,
+        Since different endpoints will have different behaviors towards milestones,
         setting ALLOW_ACCESS_TO_MILESTONE_COURSE (default is False) to True, will
         not return a 404. For example, when getting a list of courses a user is
         enrolled in, although a user may have unfulfilled milestones, the course

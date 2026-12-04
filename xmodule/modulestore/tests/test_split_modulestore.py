@@ -1660,7 +1660,7 @@ class TestCourseCreation(SplitModuleTest):
         store = modulestore()
         # Provision the UNIQUE(org, course, run) index on active_versions that deployments get from the
         # `ensure_indexes` management command. Without it MongoDB silently accepts a second doc for the
-        # same course instead of raising, which is not the behaviour we need to guard against here.
+        # same course instead of raising, which is not the behavior we need to guard against here.
         store.ensure_indexes()
         org, course, run = 'orphan_org', 'orphan_course', 'orphan_run'
         created = store.create_course(org, course, run, TEST_USER_ID, BRANCH_NAME_DRAFT)

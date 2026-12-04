@@ -157,7 +157,7 @@ def _user_can_manage_tags(user, course_key):
 
     Tag management has no legacy-permission concept, so when
     ``authz.enable_course_authoring`` is off for the course we preserve the
-    pre-RBAC behaviour and return ``True``. When the flag is on we check the
+    pre-RBAC behavior and return ``True``. When the flag is on we check the
     ``courses.manage_tags`` AuthZ permission.
     """
     return user_has_course_permission(
@@ -174,7 +174,7 @@ def _user_can_edit_title(user, course_key):
 
     Editing a title is a content-authoring action, so when
     ``authz.enable_course_authoring`` is off for the course we preserve the
-    pre-RBAC behaviour and return ``True`` (the "Edit Title" affordance was
+    pre-RBAC behavior and return ``True`` (the "Edit Title" affordance was
     historically always available). When the flag is on it tracks the
     ``courses.edit_course_content`` AuthZ permission.
     """

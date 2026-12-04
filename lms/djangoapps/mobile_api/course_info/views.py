@@ -242,7 +242,7 @@ class BlocksInfoInCourseView(BlocksInCourseView):
         id: (str) The Course's id (Course Run key)
         name: (str) The course's name
         number: (str) The course's number
-        org: (str) The course's organisation
+        org: (str) The course's organization
         start: (str) Date the course begins, in ISO 8601 notation
         start_display: (str) Readably formatted start of the course
         start_type: (str) Hint describing how `start_display` is set. One of:

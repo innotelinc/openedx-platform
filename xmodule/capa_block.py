@@ -353,7 +353,7 @@ class _BuiltInProblemBlock(  # pylint: disable=too-many-public-methods,too-many-
 
         # Capa was an XModule. When bind_for_student() was called on it with a new runtime, a new CapaModule object
         # was initialized when XModuleDescriptor._xmodule() was called next. self.lcp was constructed in CapaModule
-        # init(). To keep the same behaviour, we delete self.lcp in bind_for_student().
+        # init(). To keep the same behavior, we delete self.lcp in bind_for_student().
         if "lcp" in self.__dict__:
             del self.__dict__["lcp"]
 
