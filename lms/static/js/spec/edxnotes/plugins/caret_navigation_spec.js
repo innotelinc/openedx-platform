@@ -154,7 +154,7 @@ define([
                 expect(this.mockSubscriber).toHaveBeenCalledWith(this.annotation);
             });
 
-            it('should call Annotator#deleteAnnotation if editing is cancelled', function() {
+            it('should call Annotator#deleteAnnotation if editing is canceled', function() {
                 triggerEvent(this.element);
                 this.annotator.onEditorHide();
                 expect(this.mockSubscriber).not.toHaveBeenCalledWith('annotationCreated');
@@ -163,7 +163,7 @@ define([
                 );
             });
 
-            it('should restore selection if editing is cancelled', function() {
+            it('should restore selection if editing is canceled', function() {
                 triggerEvent(this.element);
                 this.plugin.savedRange = 'range';
                 expect(this.plugin.saveSelection).toHaveBeenCalled();

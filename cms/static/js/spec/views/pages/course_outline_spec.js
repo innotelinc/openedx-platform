@@ -696,7 +696,7 @@ describe('CourseOutlinePage', function() {
                 expectHighlightsEnabledToBe(true);
             });
 
-            it('does not change settings when enabling is cancelled', function() {
+            it('does not change settings when enabling is canceled', function() {
                 createCourse();
                 openHighlightsSettings();
                 clickCancelOnModal();
@@ -826,7 +826,7 @@ describe('CourseOutlinePage', function() {
                 expectHighlightsToBe(highlights);
             });
 
-            it('does not save highlights when cancelled', function() {
+            it('does not save highlights when canceled', function() {
                 var originalHighlights = mockHighlightValues(2),
                     editedHighlights = originalHighlights;
                 editedHighlights[1] = 'A New Value';

@@ -15154,10 +15154,10 @@ msgstr "Ûplöädéd Ⱡ'σяєм ιρѕυм ∂#"
 msgid "Failed"
 msgstr "Fäïléd Ⱡ'σяєм ιρѕυ#"
 
-#. Translators: This is the status for a video that is cancelled during upload
+#. Translators: This is the status for a video that is canceled during upload
 #. by user
 #: cms/djangoapps/contentstore/video_storage_handlers.py
-msgid "Cancelled"
+msgid "Canceled"
 msgstr "Çänçélléd Ⱡ'σяєм ιρѕυм ∂σł#"
 
 #. Translators: This is the status for a video which has failed
@@ -22328,7 +22328,7 @@ msgstr "ÇÀÛTÌÖN! Ⱡ'σяєм ιρѕυм ∂#"
 #: lms/templates/instructor/instructor_dashboard_2/send_email.html
 msgid ""
 "When you select Send Email, your email message is added to the queue for "
-"sending, and cannot be cancelled."
+"sending, and cannot be canceled."
 msgstr ""
 "Whén ýöü séléçt Sénd Émäïl, ýöür émäïl méssägé ïs äddéd tö thé qüéüé för "
 "séndïng, änd çännöt ßé çänçélléd. Ⱡ'σяєм ιρѕυм ∂σłσя ѕιт #"

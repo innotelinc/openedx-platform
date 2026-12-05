@@ -7874,7 +7874,7 @@ msgstr ""
 
 #: cms/static/js/views/utils/move_xblock_utils.js
 msgid ""
-"Move cancelled. \"{sourceDisplayName}\" has been moved back to its original "
+"Move canceled. \"{sourceDisplayName}\" has been moved back to its original "
 "location."
 msgstr ""
 "Mövé çänçélléd. \"{sourceDisplayName}\" häs ßéén mövéd ßäçk tö ïts örïgïnäl "

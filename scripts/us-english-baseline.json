@@ -5,9 +5,6 @@
       "analyse": 19,
       "analysed": 2
     },
-    "cms/static/js/spec/views/pages/course_outline_spec.js": {
-      "cancelled": 2
-    },
     "common/static/js/vendor/CodeMirror/codemirror.js": {
       "signalling": 1
     },
@@ -150,14 +147,8 @@
       "recognise": 2,
       "vapour": 2
     },
-    "lms/static/js/spec/edxnotes/plugins/caret_navigation_spec.js": {
-      "cancelled": 2
-    },
     "openedx/core/lib/tests/test_request_utils.py": {
       "maths": 14
-    },
-    "xmodule/tests/test_content.py": {
-      "humour": 2
     }
   }
 }
